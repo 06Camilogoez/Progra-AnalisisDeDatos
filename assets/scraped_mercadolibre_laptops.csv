@@ -1,0 +1,11 @@
+id,title,brand,current_price,original_price,discount_pct,rating,reviews_count,seller,is_official_store,free_shipping,is_full,condition
+MCO-101,Portatil Lenovo V14 G4 Core I5 1335u 16gb Ram 512gb Ssd 14 Fhd,Lenovo,2349900,2899900,19,4.8,142,LENOVO TIENDA OFICIAL,True,True,True,Nuevo
+MCO-102,Portátil Hp 15-fd0000la Intel Core I5 1334u 16gb 512gb Ssd 15.6 Fhd,HP,2299000,2699000,15,4.7,89,HP ONLINE COLOMBIA,True,True,True,Nuevo
+MCO-103,Laptop Asus Vivobook 15 Amd Ryzen 7 7730u 16gb Ram 512gb Ssd,ASUS,2599900,3199900,19,4.9,210,ASUS STORE COLOMBIA,True,True,True,Nuevo
+MCO-104,Portatil Acer Aspire 5 Core I7 1355u 16gb Ram 1tb Ssd Rtx 2050 4gb,Acer,3499000,4199000,17,4.6,64,TECNOPLAZA SAS,False,True,False,Nuevo
+MCO-105,Portátil Dell Inspiron 3520 Intel Core I5 1235u 16gb 512gb 120hz,Dell,2189000,2499000,12,4.5,53,DIGITAL COLOMBIA,False,True,True,Nuevo
+MCO-106,Portatil Lenovo Ideapad Slim 3 Amd Ryzen 5 7520u 16gb Ram 512gb Ssd,Lenovo,1999000,2399000,17,4.7,178,LENOVO TIENDA OFICIAL,True,True,True,Nuevo
+MCO-107,Apple MacBook Air 13 Pulgadas Chip M2 8gb Ram 256gb Ssd Gris Espacial,Apple,4699000,5499000,15,4.9,312,ISTORE COLOMBIA,True,True,True,Nuevo
+MCO-108,Laptop Gamer Lenovo Legion 5 Amd Ryzen 7 7735hs 16gb 512gb Rtx 4060,Lenovo,4899900,5799900,16,4.9,95,GAMER ZONE STORE,False,True,False,Nuevo
+MCO-109,Portatil Asus Zenbook 14 Oled Intel Core Ultra 7 155h 16gb 1tb Ssd,ASUS,4999000,5899000,15,4.8,42,ASUS STORE COLOMBIA,True,True,True,Nuevo
+MCO-110,Portatil Hp Pavilion 15 Core I7 1355u 16gb Ram 512gb Ssd Touchscreen,HP,3149000,3699000,15,4.6,76,HP ONLINE COLOMBIA,True,True,True,Nuevo
