@@ -3,14 +3,14 @@
 Proyecto de recolección automatizada y análisis de datos de portátiles en **Mercado Libre Colombia**, desarrollado en el marco del curso *Programación para Análisis de Datos* de la **Institución Universitaria Digital de Antioquia (IU Digital)**.
 
 **Autor:** Wilfran Camilo Valencia Goez  
-**Repositorio:** [https://github.com/06Camilogoez/mercadolibre-scraper](https://github.com/06Camilogoez/mercadolibre-scraper)
+**Repositorio:** [https://github.com/06Camilogoez/Progra-AnalisisDeDatos](https://github.com/06Camilogoez/Progra-AnalisisDeDatos)
 
 ---
 
 ## Estructura del Proyecto
 
 ```
-mercadolibre-scraper/
+Progra-AnalisisDeDatos/
 ├── .github/
 │   └── workflows/
 │       └── ci_cd.yml          # Pipeline de CI/CD automatizado
@@ -49,8 +49,8 @@ El repositorio implementa una estrategia de ramas **Git Flow adaptado** y un pip
 
 1. Clonar el repositorio:
 ```bash
-git clone https://github.com/06Camilogoez/mercadolibre-scraper.git
-cd mercadolibre-scraper
+git clone https://github.com/06Camilogoez/Progra-AnalisisDeDatos.git
+cd Progra-AnalisisDeDatos
 ```
 
 2. Instalar dependencias:
